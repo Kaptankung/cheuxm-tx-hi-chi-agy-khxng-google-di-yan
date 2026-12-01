@@ -64,6 +64,30 @@
       "created_at": "2026-12-01T04:04:08.607Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "6a0c4aff-29ba-486e-b5b9-0cb980b556c2",
+      "role": "agent",
+      "content": "คุณสามารถตรวจสอบโควต้าการใช้งาน Google Antigravity ได้ตามช่องทางที่ใช้งานอยู่ดังนี้ครับ:\n\n### 1. ใน Antigravity CLI (`agy`)\n- **ดูโควต้าโมเดล:** พิมพ์คำสั่ง `/usage` (หรือ `/quota`) ในช่องแชทแล้วกด Enter\n  - ระบบจะดึงข้อมูลล่าสุดและเปิดหน้าต่าง **Models & Quota** แสดงโควต้าคงเหลือแยกตามกลุ่มโมเดล (เช่น กลุ่ม Gemini และโมเดลพาร์ทเนอร์) ทั้งโควต้ารอบ **5 ชั่วโมง** และ **รายสัปดาห์**\n  - ใช้ปุ่มลูกศรขึ้น/ลงเพื่อเลื่อนดู และกด `Esc` หรือ `Q` เพื่อปิดหน้าต่าง\n- **ดูยอด AI Credits:** พิมพ์คำสั่ง `/credits` เพื่อดูยอดเครดิตคงเหลือ สรุปการใช้งานในรอบบิล และลิงก์สำหรับซื้อเครดิตเพิ่มหรืออัปเกรดแผน\n\n### 2. ในแอปเดสก์ท็อป (Antigravity App)\n- ไปที่ **Settings** (แถบเมนูด้านซ้าย) > **Models**\n- หน้านี้จะแสดงโควต้าคงเหลือของแต่ละกลุ่มโมเดล รวมถึงตัวเลือกเปิด/ปิดการใช้ **AI Credit Overages** (`Never` หรือ `Always`) เมื่อโควต้าหลักหมด\n\n---\n\n### รอบการรีเฟรชโควต้าเบื้องต้น\n- **Free / Google AI Plus:** รีเฟรชโควต้ารายสัปดาห์\n- **Google AI Pro (แบบชำระเงิน) / Ultra:** โควต้ารีเฟรชทุก **5 ชั่วโมง** (ภายใต้ลิมิตรายสัปดาห์) และสามารถใช้ **AI Credits** ต่อได้เมื่อโควต้าหลักเต็ม\n\nเอกสารเพิ่มเติม: [Model quotas (/usage)](https://antigravity.google/docs/cli/commands/usage) | [AI credits (/credits)](https://antigravity.google/docs/cli/commands/credits) | [Plans](https://antigravity.google/docs/plans)",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "b078ee2c-851c-4c53-9a8b-14db65c96dab",
+      "created_at": "2026-12-01T04:04:44.778Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "ffdc7ccb-5e4e-4bb2-ac38-cf66df3bb6c7",
+      "role": "user",
+      "content": "แล้วตอนนี้ เชื่อมต่อยังไง",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-01T04:04:44.780Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
