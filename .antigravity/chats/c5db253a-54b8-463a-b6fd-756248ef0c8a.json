@@ -3,7 +3,7 @@
   "name": "เชื่อมต่อให้ใช้ agy ของ google ได้ยังไง",
   "createdAt": "2026-12-01T04:00:32.622Z",
   "filename": "c5db253a-54b8-463a-b6fd-756248ef0c8a.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "931c7913-f34d-48f8-b89a-f06b0c3b12c0",
@@ -14,6 +14,30 @@
       "client_type": "gemini-bridge",
       "parent_message_id": null,
       "created_at": "2026-12-01T04:02:21.657Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "743e6ea8-1b87-4807-aec3-9ca451849b1b",
+      "role": "agent",
+      "content": "ในแชทนี้ยังไม่เห็นข้อความก่อนหน้าหรือไฟล์ที่ต้องการให้แปลครับ\n\nรบกวนส่งหรือวางข้อความที่ต้องการให้แปลเป็นภาษาไทยได้เลยครับ หรือหากต้องการให้อธิบาย**วิธีเชื่อมต่อและใช้งาน Google Antigravity (`agy`)** เป็นภาษาไทย ก็แจ้งมาได้เลยครับ",
+      "status": "completed",
+      "model": "gemini-3.8-flash-medium",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "931c7913-f34d-48f8-b89a-f06b0c3b12c0",
+      "created_at": "2026-12-01T04:03:23.530Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "97aa2da7-d0e5-41a9-818e-bdf1ed402661",
+      "role": "user",
+      "content": "ใช่",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-01T04:03:23.534Z",
       "sender": "ios",
       "is_cancelled": false
     }
